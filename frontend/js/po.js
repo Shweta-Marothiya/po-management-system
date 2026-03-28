@@ -1,4 +1,4 @@
-// ✅ Add Row with AI Button
+// Add Row with AI Button
 function addRow() {
   let row = `
     <tr>
@@ -15,17 +15,17 @@ function addRow() {
   $("#poTable").append(row);
 }
 
-// ✅ Remove Row
+// Remove Row
 function removeRow(btn) {
   $(btn).closest("tr").remove();
 }
 
-// ✅ AI Description Function
+// AI Description Function
 function generateDescription(productName) {
   return `This ${productName} is high quality and reliable. Perfect for business usage.`;
 }
 
-// ✅ Auto Description Button Logic
+// Auto Description Button Logic
 function autoDesc(btn) {
   let row = $(btn).closest("tr");
   let productName = row.find(".product").val();
@@ -39,7 +39,7 @@ function autoDesc(btn) {
   row.find(".desc").text(desc);
 }
 
-// ✅ Calculate Total with 5% Tax
+// Calculate Total with 5% Tax
 function calculateTotal() {
   let total = 0;
 
@@ -54,7 +54,7 @@ function calculateTotal() {
   return total.toFixed(2);
 }
 
-// ✅ Submit PO
+// Submit PO
 function submitPO() {
   let items = [];
 

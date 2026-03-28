@@ -3,10 +3,10 @@
 <head>
   <title>Vendors</title>
 
-  <!-- ✅ Bootstrap (IMPORTANT for table UI) -->
+  <!-- Bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
-  <!-- ✅ Your CSS -->
+  <!-- Your CSS -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -18,10 +18,10 @@
   <div class="sidebar">
     <h4>PO System</h4>
     <hr>
-    <p class="menu" onclick="location.href='index.html'">🏠 Dashboard</p>
-    <p class="menu" onclick="location.href='create-po.html'">📄 Create PO</p>
-    <p class="menu active">👤 Vendors</p>
-    <p class="menu" onclick="location.href='products.html'">📦 Products</p>
+    <p class="menu" onclick="location.href='index.html'">Dashboard</p>
+    <p class="menu" onclick="location.href='create-po.html'">Create PO</p>
+    <p class="menu active">Vendors</p>
+    <p class="menu" onclick="location.href='products.html'">Products</p>
   </div>
 
   <!-- Main Content -->
@@ -48,12 +48,12 @@
 
 <script>
 
-// 🔐 Optional Login Check
+// Optional Login Check
 if (!localStorage.getItem("token")) {
   window.location.href = "login.html";
 }
 
-// ✅ Fetch Vendors from API
+// Fetch Vendors from API
 fetch("http://localhost:8000/vendors/")
   .then(res => {
     if (!res.ok) throw new Error("Failed to fetch vendors");
@@ -62,7 +62,7 @@ fetch("http://localhost:8000/vendors/")
   .then(data => {
     let rows = "";
 
-    // ✅ If no data
+    // If no data
     if (data.length === 0) {
       rows = `<tr><td colspan="3">No vendors found</td></tr>`;
     } else {

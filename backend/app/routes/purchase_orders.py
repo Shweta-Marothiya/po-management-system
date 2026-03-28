@@ -4,7 +4,6 @@ from ..database import SessionLocal
 from ..models import PurchaseOrder
 from ..schemas import POCreate
 from app.crud import calculate_total
-from app.mongo import collection  # optional (MongoDB)
 
 router = APIRouter(tags=["Purchase Orders"])
 
